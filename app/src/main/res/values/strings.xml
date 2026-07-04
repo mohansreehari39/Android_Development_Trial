@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Android Trial</string>
+    <string name="splash_title">Android Trial</string>
+    <string name="splash_subtitle">Workflow check: app launched successfully.</string>
+</resources>
