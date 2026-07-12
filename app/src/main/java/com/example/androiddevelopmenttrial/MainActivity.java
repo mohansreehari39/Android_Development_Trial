@@ -1,5 +1,6 @@
 package com.example.androiddevelopmenttrial;
 
+import android.content.Intent;
 import android.os.Bundle;
 
 import androidx.appcompat.app.AppCompatActivity;
@@ -13,5 +14,8 @@ public class MainActivity extends AppCompatActivity {
 
         ActivityMainBinding binding = ActivityMainBinding.inflate(getLayoutInflater());
         setContentView(binding.getRoot());
+
+        binding.seeDetailsButton.setOnClickListener(view ->
+                startActivity(new Intent(this, DetailsActivity.class)));
     }
 }
