@@ -2,4 +2,5 @@
 <resources>
     <color name="splash_background">#141820</color>
     <color name="splash_accent">#6EE7B7</color>
+    <color name="splash_subtitle_text">#B2BAC8</color>
 </resources>
