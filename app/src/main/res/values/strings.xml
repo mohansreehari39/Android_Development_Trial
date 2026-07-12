@@ -3,4 +3,7 @@
     <string name="app_name">Android Trial</string>
     <string name="splash_title">Android Trial</string>
     <string name="splash_subtitle">Workflow check: app launched successfully.</string>
+    <string name="see_details">See details</string>
+    <string name="details_title">Details</string>
+    <string name="details_body">This screen was reached via an explicit Intent from MainActivity.</string>
 </resources>
